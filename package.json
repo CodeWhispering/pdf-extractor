@@ -1,0 +1,35 @@
+{
+  "name": "pdf-extractor",
+  "version": "1.0.0",
+  "description": "Garimpo: tira os dados de dentro de PDFs — texto com layout, tabelas para CSV e campos brasileiros conferidos (CNPJ, CPF, datas, valores, linha digitável de boleto, chave de NF-e). Roda no navegador, sem enviar o arquivo, e pela linha de comando para uma pasta inteira.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "garimpo": "node bin/garimpo.js",
+    "exemplos": "node scripts/gerar-exemplos.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "author": "NullVulp",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/gabarito": "^5.3.1",
+    "@fontsource/victor-mono": "^5.3.1",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "pdf-lib": "^1.17.1",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true,
+  "bin": {
+    "garimpo": "bin/garimpo.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
