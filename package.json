@@ -11,7 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "dependencies": {
     "@fontsource/gabarito": "^5.3.1",

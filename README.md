@@ -2,7 +2,7 @@
 
 # Garimpo: extrator de PDF
 
-[![Testes](https://github.com/NullVulp/pdf-extractor/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/pdf-extractor/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/pdf-extractor/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/pdf-extractor/actions/workflows/testes.yml)
 
 O Garimpo tira os dados de dentro de PDFs: boletos, notas fiscais (DANFE), extratos, contas e recibos. Ele entrega três coisas:
 
